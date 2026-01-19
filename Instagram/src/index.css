@@ -1,0 +1,171 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+  text-decoration: none;
+}
+
+/* Body style */
+body {
+  background-color: #fafafa;
+  color: #262626;
+}
+
+/* Top navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid #dbdbdb;
+  background-color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.logo-img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.bi {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+
+.stories-container {
+  display: flex;
+  gap: 15px;
+  padding: 16px;
+  /* background-color: #fff; */
+  border: 1px solid #dbdbdb;
+  margin-top: 10px;
+  overflow-x: auto;
+}
+
+.story {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Gradient ring */
+.story-ring {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: linear-gradient(
+    45deg,
+    #f09433,
+    #e6683c,
+    #dc2743,
+    #cc2366,
+    #bc1888
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Profile image inside ring */
+.story-ring img {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+/* Username below story */
+.story-username {
+  font-size: 12px;
+  margin-top: 6px;
+  max-width: 70px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Hover effect */
+.story:hover .story-ring {
+  transform: scale(1.05);
+  transition: transform 0.2s ease;
+}
+
+/* ========================= */
+/* POSTS SECTION */
+/* ========================= */
+
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.post {
+  background-color: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 3px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.post-header img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.post-image {
+  width: 100%;
+  object-fit: cover;
+}
+
+.post-actions {
+  display: flex;
+  padding: 10px;
+  gap: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.post-caption {
+  padding: 0 10px 10px 10px;
+  font-size: 14px;
+}
+
+/* Width helper classes */
+.w-20 {
+  width: 20%;
+}
+
+.w30 {
+  width: 30%;
+}
+

@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "naveen123",
+      "fullName": "Naveen Ramu",
+      "profilePic": "https://randomuser.me/api/portraits/men/1.jpg",
+      "posts": [
+        {
+          "id": 101,
+          "image": "https://picsum.photos/500/500?random=1",
+          "caption": "Loving this view! 😍",
+          "likes": 120,
+          "likedBy": ["user2", "user3", "user5"],
+          "comments": [
+            {
+              "id": 1,
+              "user": "user2",
+              "comment": "Amazing view!"
+            },
+            {
+              "id": 2,
+              "user": "user3",
+              "comment": "Wow! Where is this?"
+            }
+          ],
+          "shares": 5,
+          "postedAt": "2026-01-18T08:00:00Z"
+        },
+        {
+          "id": 102,
+          "image": "https://picsum.photos/500/500?random=2",
+          "caption": "Coffee vibes ☕",
+          "likes": 89,
+          "likedBy": ["user1", "user4"],
+          "comments": [
+            {
+              "id": 1,
+              "user": "user4",
+              "comment": "Looks delicious!"
+            }
+          ],
+          "shares": 2,
+          "postedAt": "2026-01-17T14:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "username": "user2",
+      "fullName": "Priya Sharma",
+      "profilePic": "https://randomuser.me/api/portraits/women/2.jpg",
+      "posts": [
+        {
+          "id": 201,
+          "image": "https://picsum.photos/500/500?random=3",
+          "caption": "Sunset vibes 🌅",
+          "likes": 200,
+          "likedBy": ["naveen123", "user3"],
+          "comments": [
+            {
+              "id": 1,
+              "user": "naveen123",
+              "comment": "Beautiful shot!"
+            }
+          ],
+          "shares": 10,
+          "postedAt": "2026-01-16T18:45:00Z"
+        }
+      ]
+    }
+
+  ]
+
+}
